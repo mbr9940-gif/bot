@@ -1,0 +1,29 @@
+[
+  {
+    "id": "66705841737904@lid",
+    "nombre": "fabricio",
+    "nivel": 1,
+    "xp": 7,
+    "rxp": 0,
+    "dinero": 49,
+    "rep": 0
+  },
+  {
+    "id": "267052526899380@lid",
+    "nombre": "Glalbert",
+    "nivel": 1,
+    "xp": 6,
+    "rxp": 0,
+    "dinero": 62,
+    "rep": 0
+  },
+  {
+    "id": "153824354406615@lid",
+    "nombre": "gui",
+    "nivel": 1,
+    "xp": 1,
+    "rxp": 0,
+    "dinero": 59,
+    "rep": 0
+  }
+]

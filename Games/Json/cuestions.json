@@ -1,0 +1,232 @@
+[
+ { 
+   "pregunta" : "Quem descobriu a América?",
+   "respuesta" : "Cristóvão Colombo"  
+  },
+  {
+  "pregunta" : "Quem foi o líder máximo do movimento nazista?",
+  "respuesta" : "Adolf Hitler" 
+  },
+  {
+  "pregunta" : "Quem criou a bomba nuclear?",
+  "respuesta" : "Robert Oppenheimer"
+  },
+  {
+  "pregunta" : "Animal como a lagartixa que pode mudar a cor da sua pele?",
+    "respuesta": "Camaleão"
+  },
+  { 
+    "pregunta" : "O rio mais longo da América?",
+    "respuesta": "Amazonas"
+  },
+  { 
+    "pregunta": "O nome do luxuoso navio de passageiros que afundou durante sua viagem inaugural em 1912?",
+    "respuesta": "Titanic"
+  },
+  {
+   "pregunta": "Qual é o maior oceano do mundo?", 
+   "respuesta": "O Oceano Pacífico"
+   },
+   {
+   "pregunta": "Quem escreveu 'Cem Anos de Solidão'?",
+    "respuesta": "Gabriel García Márquez"
+    },
+   {
+  "pregunta": "Qual é a capital da Itália?", 
+  "respuesta": "Roma"
+  },
+  {
+  "pregunta": "Em que ano terminou a Segunda Guerra Mundial?", 
+  "respuesta": "1945"
+  },
+   {
+"pregunta": "Quem foi o primeiro presidente dos Estados Unidos?",
+ "respuesta": "George Washington"
+ },
+ {
+ "pregunta": "Em que ano começou a Revolução Francesa?", 
+ "respuesta": "1789"
+ },
+   {
+"pregunta": "Qual é o maior país do mundo em área terrestre?",
+ "respuesta": "Rússia"
+ },
+   {
+"pregunta": "Quem pintou a Mona Lisa?", 
+"respuesta": "Leonardo da Vinci"
+ },
+   {
+"pregunta": "Qual é o metal mais abundante na crosta terrestre?",
+ "respuesta": "O alumínio"
+ },
+   {
+"pregunta": "Quem foi o autor de 'O Pequeno Príncipe'?", 
+"respuesta": "Antoine de Saint-Exupéry"
+ },
+   {
+"pregunta": "Em que ano Cristóvão Colombo chegou à América?",
+ "respuesta": "1492"
+ },
+   {
+"pregunta": "Qual é a montanha mais alta da África?",
+ "respuesta": "O Kilimanjaro"
+ },
+   {
+"pregunta": "Quem descobriu a penicilina?", 
+"respuesta": "Alexander Fleming"
+ },
+   {
+"pregunta": "Qual é o elemento mais comum na atmosfera terrestre?", 
+"respuesta": "O nitrogênio"
+ },
+   {
+"pregunta": "Quem escreveu 'Romeu e Julieta'?", 
+"respuesta": "William Shakespeare"
+ },
+   {
+"pregunta": "Em que ano a ONU foi fundada?", 
+"respuesta": "1945"
+ },
+   {
+"pregunta": "Qual é o maior animal terrestre?",
+ "respuesta": "O elefante africano"
+ },
+   {
+"pregunta": "Quem foi o primeiro homem na Lua?",
+ "respuesta": "Neil Armstrong"
+ },
+   {
+"pregunta": "Qual é a capital do Canadá?", 
+"respuesta": "Ottawa"
+ },
+   {
+"pregunta": "Em que ano começou a Primeira Guerra Mundial?",
+ "respuesta": "1914"
+ },
+   {
+"pregunta": "Quem escreveu 'Dom Quixote de La Mancha'?",
+ "respuesta": "Miguel de Cervantes"
+ },
+   {
+"pregunta": "Qual é o país mais populoso do mundo?", 
+"respuesta": "China"
+ },
+   {
+"pregunta": "Quem foi o primeiro imperador romano?",
+ "respuesta": "César Augusto"
+ },
+   {
+"pregunta": "Em que ano foi assinada a Declaração de Independência dos Estados Unidos?",
+ "respuesta": "1776"
+ },
+   {
+"pregunta": "Qual é a montanha mais alta do mundo?",
+ "respuesta": "O Monte Everest"
+ },
+   {
+"pregunta": "Quem foi o líder da Revolução Russa?",
+ "respuesta": "Vladimir Lenin"
+ },
+   {
+"pregunta": "Qual é o menor país do mundo?", 
+"respuesta": "O Vaticano"
+ },
+   {
+"pregunta": "Em que país fica o rio Nilo?", 
+"respuesta": "Egito"
+ },
+   {
+"pregunta": "Quem escreveu 'Orgulho e Preconceito'?", 
+"respuesta": "Jane Austen"
+ },
+   {
+"pregunta": "Qual é o animal mais rápido do mundo?", 
+"respuesta": "O guepardo"
+ },
+   {
+"pregunta": "Quem pintou 'A Noite Estrelada'?", 
+"respuesta": "Vincent van Gogh"
+ },
+   {
+"pregunta": "Em que país fica a Grande Muralha da China?", 
+"respuesta": "China"
+ },
+   {
+"pregunta": "Qual é o maior país da América do Sul?",
+ "respuesta": "Brasil"
+ },
+   {
+"pregunta": "Quem foi o primeiro astronauta a orbitar a Terra?", 
+"respuesta": "Yuri Gagarin"
+ },
+   {
+"pregunta": "Qual é o rio mais longo do mundo?", 
+"respuesta": "O rio Amazonas"
+ },
+   {
+"pregunta": "Quem é o autor de '1984'?", 
+"respuesta": "George Orwell"
+ },
+   {
+"pregunta": "Em que ano foi assinada a Declaração Universal dos Direitos Humanos da ONU?", 
+"respuesta": "1948"
+ },
+   {
+"pregunta": "Qual é a capital da Austrália?", "respuesta": "Camberra"
+ },
+   {
+"pregunta": "Quem pintou 'A Última Ceia'?", 
+"respuesta": "Leonardo da Vinci"
+ },
+   {
+"pregunta": "Qual é o maior deserto do mundo?", 
+"respuesta": "O deserto do Saara"
+ },
+   {
+"pregunta": "Quem escreveu 'A Odisseia'?", "respuesta": "Homero"
+ },
+   {
+"pregunta": "Em que ano o Google foi fundado?", 
+"respuesta": "1998"
+ },
+   {
+"pregunta": "Qual é o metal mais caro do mundo?", 
+"respuesta": "O ródio"
+ },
+   {
+"pregunta": "Quem foi o presidente dos Estados Unidos durante a Segunda Guerra Mundial?", 
+"respuesta": "Franklin D. Roosevelt"
+ },
+   {
+"pregunta": "Qual é o menor país da América do Sul?", 
+"respuesta": "Suriname"
+ },
+   {
+"pregunta": "Quem foi o primeiro homem a alcançar o Polo Sul?", 
+"respuesta": "Roald Amundsen"
+ },
+   {
+"pregunta": "Em que país fica a cidade de Petra?", 
+"respuesta": "Jordânia"
+ },
+   {
+"pregunta": "Qual é a capital da Argentina?", 
+"respuesta": "Buenos Aires"
+ },
+   {
+"pregunta": "Quem escreveu 'O Senhor dos Anéis'?", 
+"respuesta": "J.R.R. Tolkien"
+ },
+   {
+"pregunta": "Qual é o menor oceano do mundo?", 
+"respuesta": "O Oceano Ártico"
+ },
+   {
+"pregunta": "Quem foi o primeiro homem a chegar ao Polo Norte?", 
+"respuesta": "Robert Edwin Peary"
+ },
+   {
+"pregunta": "Em que ano terminou a Guerra Fria?", 
+"respuesta": "1991"
+}
+  ]
